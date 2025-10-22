@@ -8,7 +8,7 @@
 
 
 body {
-  background-color: #1B3C53;
+  background-color: #545E75;
     /*color: rgb(63, 62, 60);*/
     min-height: 200vh;
     opacity: 0;
@@ -65,7 +65,7 @@ li, a, button {
     z-index: 1000;
     width: 100%;
     color: rgb(159, 138, 138);
-  background-color: #1B3C53;
+    background-color: #545E75;
     backdrop-filter: blur(10px); 
     -webkit-backdrop-filter: blur(10px);
     
@@ -95,12 +95,14 @@ li, a, button {
 }
 
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 600px) {
   .nav-bar {
-    flex-direction: column;  
+    display: flex;
+    flex-direction: row;  
     align-items: center;     
-    gap: 20px;               
-    background-color: rgba(27, 60, 83, 0.9);
+    gap: 20px;    
+    /*border-radius: 15px;           
+    background-color: rgba(27, 60, 83, 0.9);*/
     padding: 20px 0;
     width: 100%;
   }
@@ -162,9 +164,9 @@ li, a, button {
     justify-content: space-between;
     align-items: center;
     padding: 20px;
-    margin: 65px 130px;
+    margin: 80px 130px;
     color: #e3d1d1;
-    background-color: #1B3C53;
+    background-color: #545E75;
 }
 
 .home-text {
@@ -219,11 +221,12 @@ li, a, button {
 #about {
     position: relative;
     padding: 60px 20px;
-    background-color: #3774a2;
+    background-color: #9da6bd;
     color: #F9F3EF;
     text-align: center;
     font-family: 'Orbitron', sans-serif;
     scroll-margin-top: 100px; 
+   
 }
 
 
@@ -252,6 +255,7 @@ li, a, button {
     border-radius: 20px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
     transition: transform 0.3s ease;
+    cursor: pointer;
 }
 
 .img-pic:hover {
@@ -267,12 +271,20 @@ li, a, button {
     backdrop-filter: blur(6px);
     box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     line-height: 1.7;
+    cursor: pointer;
+       transition: all 0.3s ease-in;
+}
+
+.hero:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.03);
 }
 
 .hero h3 {
     font-size: 24px;
     margin-bottom: 10px;
     color: #fff;
+    font-weight: bold;
 }
 
 .hero h4 {
@@ -299,8 +311,8 @@ li, a, button {
 
 
 #projects {
-  background-color: #1B3C53;
-  color: #F9F3EF;
+  background-color: #82A0BC;
+  color: #d2c6be;
   text-align: center;
   padding: 180px 40px;
   font-family: 'Orbitron', sans-serif;
@@ -386,7 +398,7 @@ li, a, button {
 
 
 #contact {
-  background-color: #3774a2;
+  background-color: #736f75;
   color: #F9F3EF;
   text-align: center;
   padding: 150px 75px;
@@ -455,7 +467,7 @@ li, a, button {
 }
 
 #footer {
-  background-color: rgba(27, 60, 83, 0.9);
+  background-color: #887d71;
   backdrop-filter: blur(10px);
   color: #F9F3EF;
   text-align: center;
